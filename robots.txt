@@ -1,0 +1,4 @@
+User-agent: *
+Sitemap: http://www.galvestonplumbingpro.com/urllist.txt
+Sitemap: http://www.galvestonplumbingpro.com/sitemap.xml
+Allow: /

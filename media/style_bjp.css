@@ -1,0 +1,271 @@
+/**************/
+/* HTML5 CSS3 */
+/**************/
+body{
+	width:100%;
+	margin: 0;
+	background: url(images/newbg.png) #fe6a29; /*orange*/
+	/*background: url(images/newbg.png) #00C6FF;*/ /*blue*/
+	/*background: url(images/newbg.png) #aab733;*/ /*green*/
+	/*background: url(images/newbg.png) #3a600d;*/ /*dark green*/
+	/*background: url(images/newbg.png) #ecb848;*/ /*yellow*/
+	/*background: url(images/newbg.png) #fa9d24;*/ /*dark yellow*/
+	/*background: url(images/newbg.png) #4e425a;*/ /*dark violet*/	
+	/*background: url(images/newbg.png) #971517;*/ /*dark red*/
+	font-family: Arial, Helvetica, Sans-Serif;
+	font-style: normal;
+}
+/**********/
+/* Header */
+/**********/
+
+header{
+	font-size: 24px;
+	font-weight: bold;
+	color: #22485D;
+}
+body > header > section{
+	width:996px;
+	height:307px;
+	background:url(images/header-bjp.png) no-repeat left top transparent;
+	border: 8px solid #fff;
+	margin: 15px auto;
+}
+/***********/
+/* Content */
+/***********/
+body > section{
+	width:1012px;
+	margin: 0 auto;
+	padding:0px;
+}
+body > section .left-side{
+		float:left;
+		width:307px;
+		background:none;
+		/*margin-left:5px;*/
+		/*border:solid 1px #333333;*/
+}
+body > section > aside > nav ul{
+	margin:5px 0 10px 0;
+	padding:0;
+	list-style:none;
+}
+body > section > aside > nav ul li{
+	width:307px;
+	height:46px;
+	background-color: #1b1b1b;
+	margin-bottom:5px;
+}
+body > section > aside > nav ul li a{
+	color:#fff;
+	display: block;
+	overflow: hidden;
+	cursor: pointer;
+	font-size: 20px;
+	line-height:45px;
+	text-align: center;
+	text-shadow:1px 1px 0 #333;
+	text-decoration: none;
+	font-weight: bold;
+	width: 307px;
+	height: 46px;	
+}
+body > section > aside > nav ul li:hover{
+	opacity:0.8;
+}
+body > section > section.right-side{
+	float:right;
+	background-color: #fff;
+	width:675px;
+	padding:0;
+	border:8px solid #ffffff;
+	min-height:200px;
+}
+body > section > section.right-side ul{
+	margin:20px 0 10px;
+}
+body > section > section.right-side ul li {
+	margin-left: 30px;
+	margin-bottom: 5px;
+	line-height: 22px;
+	list-style: square;
+	font-family: Arial, Helvetica, Sans-Serif;
+	font-size: 16px;
+	font-weight: 100;
+}
+body > section > section.companies{
+	float:right;
+	margin:20px 5px 0 20px;
+	width:680px;
+}
+body > section > section.companies ul{
+	list-style:none;
+	margin:0px;
+}
+body > section > section.companies ul li{
+	float:left;
+}	
+/***********/
+/* Foooter */
+/***********/
+body > footer{
+	width:1012px;
+	margin: 10px auto 10px;
+	background-color:#1b1b1b;
+}
+body > footer > nav ul li{
+	float:left;
+	padding:15px 20px;
+}
+.navfont{
+	font-family:Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	line-height: 14px;
+	text-decoration: none;
+	margin: 10px 10px 20px;
+}
+
+.navfont a {
+	color: #fff;
+	display: inline-block;
+	overflow: hidden;
+	text-align: center;
+    text-decoration: none;
+    margin: 0 4px 10px;
+	padding: 10px 4px;
+	font-size: 14px;
+    font-weight: bold;
+	overflow: hidden;
+}
+.navfont a:hover {
+	background-color: #fff;
+	color: #000;
+}
+/************/
+/* Required */
+/************/
+.image-left{
+	float:left;
+	border: 4px solid #1b1b1b;
+	margin: 0 10px 5px 0;
+}
+.image-right{
+	float:right;
+	border: 4px solid #1b1b1b;
+	margin: 0 0 5px 10px;
+}
+.image-center{
+	display:block;
+	margin-left:auto;
+	margin-right:auto;
+	margin-bottom:5px;
+	border: 4px solid #1b1b1b;
+	box-shadow: 0px 1px 2px #000;
+}
+.image-noborder{
+	border: none;
+	box-shadow: none;
+	border-radius:none;
+}
+/************/
+/* Required */
+/************/
+
+/************/
+/* Styles */
+/************/
+h1, h2 {
+	font-family: verdana, helvetica, arial, sans-serif;
+	letter-spacing: 1px;
+	color: #fe6a29;
+	background-color: #1b1b1b;
+	font-weight: 100;
+	padding:0 10px;
+	margin:0 0 10px;
+  	text-align:center;
+	line-height:40px;
+}
+h1{
+	font-size: 26px;
+}
+h2{
+	font-size: 22px;
+}
+h3, h4, h5, h6 {
+	padding-bottom:10px;
+	color: #000;
+}
+h3{
+	font-size: 22px;
+}
+h4{
+	font-size: 18px;
+}
+h5{
+	font-size: 16px;
+}
+h6{
+	font-size: 14px;
+}
+p {
+	font-family:Arial, Helvetica, sans-serif;
+	font-size: 15px;
+	margin: 10px 0;
+	line-height: 20px;
+}
+.clearfix{clear:both;width:100%;}
+.colorfix{color: #22485D;}
+.copyright{
+	clear:both;
+	padding: 0 20px 10px;
+	color:white;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	text-align:center;
+	line-height: 14px;
+}
+.callus_tpl{
+	background-color: #1b1b1b;
+	background-image: url(images/callnow_bjp.png); 
+	background-repeat:no-repeat;
+	background-position:10px;
+	width: 665px;
+	padding-right:10px;
+	height: 120px;
+	font: 32pt Impact;
+	color:#fe6a29;
+	text-transform: uppercase;
+	text-align:right;
+	float:right;
+	clear:both;
+	line-height:120px;
+	letter-spacing:5px;
+	text-shadow: 2px 2px 5px black;
+}
+.calltoaction img{
+	background: #fe6a29; /*orange*/
+	/*background: #00C6FF;*/ /*blue*/
+	/*background: #aab733;*/ /*green*/
+	/*background: #3a600d;*/ /*dark green*/
+	/*background: #ecb848;*/ /*yellow*/
+	/*background: #fa9d24;*/ /*dark yellow*/
+	/*background: #4e425a;*/ /*dark violet*/	
+	/*background: #971517;*/ /*dark red*/
+}
+.black-box{
+	background-color:#1b1b1b;
+	padding:8px;
+	margin-bottom:10px;
+}
+.white-box{
+	background-color:#ffffff;
+	padding:8px;
+	margin-bottom:10px;
+}
+.black-box p{
+	color:#fff;
+}
+/************/
+/* Styles */
+/************/
